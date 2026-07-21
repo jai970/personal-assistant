@@ -1,0 +1,6 @@
+{
+  "name": "AI Personal Assistant Chat",
+  "description": "An interactive, highly polished mock workspace assistant showing scheduled calendar items, task flows, voice transcripts, and OAuth link statuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
